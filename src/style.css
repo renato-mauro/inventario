@@ -1,0 +1,61 @@
+:root {
+  --ink: #163634;
+  --muted: #465f5b;
+  --green: #104d48;
+  --line: #d7e4df;
+  --bs-body-color: var(--ink);
+  --bs-body-bg: #f2f7f5;
+  --bs-link-color-rgb: 16, 77, 72;
+}
+
+.shell { width: min(100% - 2rem, 52rem); margin-inline: auto; }
+.topbar { background: #fff; border-bottom: 1px solid var(--line); }
+.topbar-inner { min-height: 4.1rem; display: flex; align-items: center; justify-content: space-between; gap: .4rem 1rem; flex-wrap: wrap; padding-block: .45rem; }
+.brand { display: inline-flex; align-items: center; gap: .55rem; font-weight: 750; text-decoration: none; min-height: 44px; }
+.brand-icon { background: #e0f0e9; color: var(--green); padding: .4rem .55rem; border-radius: .65rem; }
+nav { display: flex; gap: .35rem; }
+nav a { border-radius: .65rem; display: grid; place-items: center; min-height: 44px; padding-inline: .7rem; text-decoration: none; font-weight: 650; }
+nav a[aria-current] { background: #e0f0e9; }
+.main { padding-block: 1.25rem 3rem; }
+.hero, .panel { border-radius: 1.15rem; padding: clamp(1rem, 4vw, 2rem); margin-bottom: 1rem; }
+.hero { background: var(--green); color: white; overflow-wrap: anywhere; }
+.hero-label { color: #c8efe0; font-size: .9rem; font-weight: 650; margin-bottom: .65rem; }
+.hero h1 { font-weight: 750; letter-spacing: -.035em; }
+.hero p { color: #e0f2ed; margin-bottom: 1rem; }
+.hero a, .hero button { color: var(--green); font-weight: 650; }
+.panel { background: #fff; border: 1px solid var(--line); }
+.panel h2, .record h3 { font-weight: 700; }
+.back { margin-bottom: .85rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; }
+.btn { min-height: 44px; display: inline-flex; align-items: center; gap: .4rem; justify-content: center; }
+.btn-primary, .btn-outline-primary { --bs-btn-hover-bg: #0a3e3a; --bs-btn-hover-border-color: #0a3e3a; --bs-btn-active-bg: #0a3e3a; --bs-btn-active-border-color: #0a3e3a; }
+.btn-primary { --bs-btn-bg: var(--green); --bs-btn-border-color: var(--green); --bs-btn-disabled-bg: var(--green); --bs-btn-disabled-border-color: var(--green); }
+.btn-outline-primary { --bs-btn-color: var(--green); --bs-btn-border-color: var(--green); --bs-btn-disabled-color: var(--green); --bs-btn-disabled-border-color: var(--green); }
+.form-control { background-color: #fff; min-height: 44px; }
+.form-label { font-weight: 600; }
+:focus-visible { outline: 3px solid #1a67a8 !important; outline-offset: 3px; }
+.record { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; padding-block: .9rem; border-top: 1px solid var(--line); }
+.record:last-child { padding-bottom: 0; }
+.record-main { flex: 1 1 12rem; overflow-wrap: anywhere; }
+.record-main p { color: var(--muted); margin-bottom: 0; }
+.record h2, .record h3 { margin-bottom: .25rem; }
+.record .field-form { width: 100%; }
+.field-form { margin-bottom: .85rem; }
+.field-form label { display: block; }
+.empty { color: var(--muted); padding-block: .6rem; margin: 0; }
+.install summary { min-height: 44px; line-height: 44px; font-weight: 700; cursor: pointer; }
+.install summary + .install-steps { margin-top: .6rem; }
+.install-steps { padding-inline-start: 1.55rem; }
+.install-steps li + li { margin-top: .65rem; }
+.quantity { display: flex; gap: .5rem; max-width: 24rem; }
+.quantity button { min-width: 44px; font-weight: 750; }
+.quantity input { text-align: center; }
+.scanner { margin-top: 1rem; }
+.scanner video { display: block; width: min(100%, 28rem); aspect-ratio: 4 / 3; background: #172824; object-fit: contain; border-radius: .75rem; margin-bottom: .75rem; }
+.notice, .status-note { border-radius: .75rem; padding: .8rem 1rem; margin-bottom: 1rem; }
+.notice { background: #fff2d5; color: #5d4211; }
+.status-note, .import-summary { background: #e2f4ec; color: #175045; }
+.import-summary { border-radius: .75rem; padding: 1rem; overflow-wrap: anywhere; }
+dialog { width: min(calc(100% - 2rem), 28rem); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 1rem; padding: 1.25rem; overflow-wrap: anywhere; }
+dialog::backdrop { background: rgb(10 36 32 / 63%); }
+.code { white-space: pre-wrap; font-family: ui-monospace, monospace; }
